@@ -1,0 +1,15 @@
+[
+    {
+        "id": "pcb",
+        "name": "Piedmont Community Band",
+        "shortName": "PCB",
+        "concerts": [
+            {
+                "year": "2026",
+                "slug": "holiday",
+                "name": "Holiday Concert 2026",
+                "playlist": "concerts/pcb-2026-holiday.json"
+            }
+        ]
+    }
+]

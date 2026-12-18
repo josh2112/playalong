@@ -9,7 +9,8 @@ declare global {
 
 export function useYouTubePlayer(elId: string) {
     let player: any;
-    let positionUpdateTimer: number;
+    let positionUpdateTimer: number | undefined;
+    let activeLoadHandler: ((e: any) => void) | null = null;
 
     const ready = ref(false);
     const isPlaying = ref(false);
@@ -42,8 +43,8 @@ export function useYouTubePlayer(elId: string) {
 
     watch(isPlaying, (playing) => {
         if (playing) {
-            positionUpdateTimer = setInterval(
-                () => (position.value = player.getCurrentTime()),
+            positionUpdateTimer = window.setInterval(
+                () => (position.value = player?.getCurrentTime?.() ?? 0),
                 100,
             );
         } else {
@@ -51,16 +52,25 @@ export function useYouTubePlayer(elId: string) {
         }
     });
 
-    watch(isHalfSpeed, (halfSpeed) => player.setPlaybackRate(halfSpeed ? 0.5 : 1));
+    watch(isHalfSpeed, (halfSpeed) => {
+        player?.setPlaybackRate?.(halfSpeed ? 0.5 : 1);
+    });
 
     const waitForVideoLoaded = async () =>
         new Promise<void>((resolve) => {
+            if (activeLoadHandler) {
+                player?.removeEventListener?.("onStateChange", activeLoadHandler);
+            }
             const handler = (e: any) => {
                 if (e.data == 1) {
                     player.removeEventListener("onStateChange", handler);
+                    if (activeLoadHandler === handler) {
+                        activeLoadHandler = null;
+                    }
                     resolve();
                 }
             };
+            activeLoadHandler = handler;
             player.addEventListener("onStateChange", handler);
         });
 
@@ -71,20 +81,25 @@ export function useYouTubePlayer(elId: string) {
         isHalfSpeed,
         // cue paused at a position, so the countoff can run before playback
         loadVideo: async (videoId: string, seconds: number) => {
+            if (!player) return;
             const loaded = waitForVideoLoaded();
             player.loadVideoById({ videoId, startSeconds: seconds });
             await loaded;
             player.pauseVideo();
+            player.setPlaybackRate(isHalfSpeed.value ? 0.5 : 1);
         },
         seek: (seconds: number) => {
-            player.seekTo(seconds, true);
+            player?.seekTo?.(seconds, true);
             position.value = seconds;
         },
-        play: () => player.playVideo(),
-        pause: () => player.pauseVideo(),
+        play: () => player?.playVideo?.(),
+        pause: () => player?.pauseVideo?.(),
         setMute: (isMute: boolean) => {
+            if (!player) return;
             if (isMute) player.mute();
             else player.unMute();
         },
     };
 }
+
+export type YouTubePlayer = ReturnType<typeof useYouTubePlayer>;
