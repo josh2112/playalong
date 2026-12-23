@@ -9,6 +9,12 @@
                 "slug": "holiday",
                 "name": "Holiday Concert 2026",
                 "playlist": "concerts/pcb-2026-holiday.json"
+            },
+            {
+                "year": "2027",
+                "slug": "spring",
+                "name": "Spring Concert 2027",
+                "playlist": "concerts/pcb-2027-spring.json"
             }
         ]
     }
