@@ -4,12 +4,95 @@
         "id": "Ev_V5-nZhEg",
         "length": 322,
         "cues": [
-            // 9 19 30 38 48 56 64 72 83 90 98 106 114 122
             {
                 "mark": "1",
-                "bpm": 66,
-                "countoff": "Ttt_",
-                "seek": 2.4
+                "bpm": 88,
+                "countoff": "Tttt",
+                "seek": 4
+            },
+            {
+                "mark": "9",
+                "bpm": 144,
+                "countoff": "Tttt",
+                "seek": 28.5
+            },
+            {
+                "mark": "19",
+                "bpm": 144,
+                "countoff": "Tttt",
+                "seek": 45
+            },
+            {
+                "mark": "30",
+                "bpm": 132,
+                "countoff": "Tttt",
+                "seek": 64
+            },
+            {
+                "mark": "38",
+                "bpm": 132,
+                "countoff": "Tttt",
+                "seek": 81
+            },
+            {
+                "mark": "48",
+                "bpm": 112,
+                "countoff": "Tttt",
+                "seek": 101
+            },
+            {
+                "mark": "56",
+                "bpm": 76,
+                "countoff": "Tttt",
+                "seek": 125
+            },
+            {
+                "mark": "64",
+                "bpm": 76,
+                "countoff": "Tttt",
+                "seek": 153
+            },
+            {
+                "mark": "72",
+                "bpm": 76,
+                "countoff": "Tttt",
+                "seek": 181
+            },
+            {
+                "mark": "83",
+                "bpm": 76,
+                "countoff": "Tttt",
+                "seek": 219
+            },
+            {
+                "mark": "90",
+                "bpm": 144,
+                "countoff": "Tttt",
+                "seek": 239
+            },
+            {
+                "mark": "98",
+                "bpm": 144,
+                "countoff": "Tttt",
+                "seek": 252
+            },
+            {
+                "mark": "106",
+                "bpm": 144,
+                "countoff": "Tttt",
+                "seek": 265
+            },
+            {
+                "mark": "114",
+                "bpm": 144,
+                "countoff": "Tttt",
+                "seek": 279
+            },
+            {
+                "mark": "122",
+                "bpm": 132,
+                "countoff": "Tttt",
+                "seek": 293
             }
         ]
     },
@@ -18,12 +101,65 @@
         "id": "z0gI8PjuB9o",
         "length": 177,
         "cues": [
-            // 10 18 26 34 50 58 66 74 82
             {
                 "mark": "1",
-                "bpm": 66,
-                "countoff": "Ttt_",
-                "seek": 2.4
+                "bpm": 90,
+                "countoff": "Tttt",
+                "seek": 13
+            },
+            {
+                "mark": "10",
+                "bpm": 90,
+                "countoff": "Tttt",
+                "seek": 35
+            },
+            {
+                "mark": "18",
+                "bpm": 90,
+                "countoff": "Tttt",
+                "seek": 56
+            },
+            {
+                "mark": "26",
+                "bpm": 110,
+                "countoff": "Tttt",
+                "seek": 76
+            },
+            {
+                "mark": "34",
+                "bpm": 124,
+                "countoff": "Tttt",
+                "seek": 93
+            },
+            {
+                "mark": "50",
+                "bpm": 132,
+                "countoff": "Tttt",
+                "seek": 109
+            },
+            {
+                "mark": "58",
+                "bpm": 149,
+                "countoff": "Tttt",
+                "seek": 123
+            },
+            {
+                "mark": "66",
+                "bpm": 155,
+                "countoff": "Tttt",
+                "seek": 136
+            },
+            {
+                "mark": "74",
+                "bpm": 180,
+                "countoff": "Tttt",
+                "seek": 148
+            },
+            {
+                "mark": "82",
+                "bpm": 192,
+                "countoff": "Tttt",
+                "seek": 158.5
             }
         ]
     },
@@ -32,12 +168,53 @@
         "id": "WZShyNifQks",
         "length": 338,
         "cues": [
-            // A B C D E F G
             {
                 "mark": "1",
-                "bpm": 66,
-                "countoff": "Ttt_",
-                "seek": 2.4
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 32
+            },
+            {
+                "mark": "A",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 81
+            },
+            {
+                "mark": "B",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 131
+            },
+            {
+                "mark": "C",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 159
+            },
+            {
+                "mark": "D",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 192
+            },
+            {
+                "mark": "E",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 215
+            },
+            {
+                "mark": "F",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 266
+            },
+            {
+                "mark": "G",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 295
             }
         ]
     },
@@ -49,9 +226,51 @@
             // 6 16 26 35 41 45 51
             {
                 "mark": "1",
-                "bpm": 66,
-                "countoff": "Ttt_",
-                "seek": 2.4
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 7
+            },
+            {
+                "mark": "6",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 27
+            },
+            {
+                "mark": "16",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 67
+            },
+            {
+                "mark": "26",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 107
+            },
+            {
+                "mark": "35",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 143
+            },
+            {
+                "mark": "41",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 168
+            },
+            {
+                "mark": "45",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 184
+            },
+            {
+                "mark": "51",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 208
             }
         ]
     },
@@ -63,9 +282,39 @@
             // 9 21 31 39 45
             {
                 "mark": "1",
-                "bpm": 66,
-                "countoff": "Ttt_",
-                "seek": 2.4
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 1.5
+            },
+            {
+                "mark": "9",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 34
+            },
+            {
+                "mark": "21",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 87
+            },
+            {
+                "mark": "31",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 130
+            },
+            {
+                "mark": "39",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 169
+            },
+            {
+                "mark": "45",
+                "bpm": 60,
+                "countoff": "Tttt",
+                "seek": 198
             }
         ]
     },
@@ -79,7 +328,7 @@
                 "mark": "1",
                 "bpm": 66,
                 "countoff": "Ttt_",
-                "seek": 2.4
+                "seek": 2
             }
         ]
     },
