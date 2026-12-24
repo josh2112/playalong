@@ -1,23 +1,24 @@
 import { useLocalStorage } from "@vueuse/core";
 
 const downbeatLeadMs = useLocalStorage("playalong.downbeatLeadMs", 100);
-const lastCueByVideo = useLocalStorage<Record<string, number>>("playalong.lastCueByVideo", {});
+const lastCueByVideo = useLocalStorage<Record<string, string>>("playalong.lastCueByVideo", {});
 
 export function useSettings() {
-    function getLastCueMeasure(videoId: string): number | undefined {
-        return lastCueByVideo.value[videoId];
+    function getLastCueMark(videoId: string): string | undefined {
+        const value = lastCueByVideo.value[videoId];
+        return value !== undefined ? String(value) : undefined;
     }
 
-    function setLastCueMeasure(videoId: string, measure: number) {
+    function setLastCueMark(videoId: string, mark: string) {
         lastCueByVideo.value = {
             ...lastCueByVideo.value,
-            [videoId]: measure,
+            [videoId]: mark,
         };
     }
 
     return {
         downbeatLeadMs,
-        getLastCueMeasure,
-        setLastCueMeasure,
+        getLastCueMark,
+        setLastCueMark,
     };
 }

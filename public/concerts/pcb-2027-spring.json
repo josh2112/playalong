@@ -4,8 +4,9 @@
         "id": "Ev_V5-nZhEg",
         "length": 322,
         "cues": [
+            // 9 19 30 38 48 56 64 72 83 90 98 106 114 122
             {
-                "measure": 1,
+                "mark": "1",
                 "bpm": 66,
                 "countoff": "Ttt_",
                 "seek": 2.4
@@ -17,8 +18,9 @@
         "id": "z0gI8PjuB9o",
         "length": 177,
         "cues": [
+            // 10 18 26 34 50 58 66 74 82
             {
-                "measure": 1,
+                "mark": "1",
                 "bpm": 66,
                 "countoff": "Ttt_",
                 "seek": 2.4
@@ -30,8 +32,9 @@
         "id": "WZShyNifQks",
         "length": 338,
         "cues": [
+            // A B C D E F G
             {
-                "measure": 1,
+                "mark": "1",
                 "bpm": 66,
                 "countoff": "Ttt_",
                 "seek": 2.4
@@ -43,8 +46,9 @@
         "id": "Arqrqe371lg",
         "length": 266,
         "cues": [
+            // 6 16 26 35 41 45 51
             {
-                "measure": 1,
+                "mark": "1",
                 "bpm": 66,
                 "countoff": "Ttt_",
                 "seek": 2.4
@@ -56,8 +60,9 @@
         "id": "XMjOah9Ifik",
         "length": 234,
         "cues": [
+            // 9 21 31 39 45
             {
-                "measure": 1,
+                "mark": "1",
                 "bpm": 66,
                 "countoff": "Ttt_",
                 "seek": 2.4
@@ -69,8 +74,9 @@
         "id": "3KE2IlKPkUM",
         "length": 358,
         "cues": [
+            // A B C D E F G H I J
             {
-                "measure": 1,
+                "mark": "1",
                 "bpm": 66,
                 "countoff": "Ttt_",
                 "seek": 2.4
@@ -83,7 +89,7 @@
         "length": 112,
         "cues": [
             {
-                "measure": 1,
+                "mark": "1",
                 "bpm": 66,
                 "countoff": "Ttt_",
                 "seek": 2.4
@@ -96,7 +102,7 @@
         "length": 552,
         "cues": [
             {
-                "measure": 1,
+                "mark": "1",
                 "bpm": 66,
                 "countoff": "Ttt_",
                 "seek": 2.4

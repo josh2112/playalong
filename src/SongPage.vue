@@ -36,7 +36,7 @@ const {
     findVideo,
 } = useCatalog();
 
-const { downbeatLeadMs, getLastCueMeasure, setLastCueMeasure } = useSettings();
+const { downbeatLeadMs, getLastCueMark, setLastCueMark } = useSettings();
 
 const currentBand = computed(() => findBand(props.band));
 const currentConcert = computed(() => findConcert(currentBand.value, props.year, props.concert));
@@ -47,7 +47,7 @@ const video = computed(() => findVideo(videos.value, props.song));
 const currentCue = ref<Cue>();
 const nextCue = computed(() => {
     if (!video.value || !currentCue.value) return undefined;
-    const index = video.value.cues.findIndex((c) => c.measure == currentCue.value?.measure);
+    const index = video.value.cues.findIndex((c) => c.mark === currentCue.value?.mark);
     return index >= 0 ? video.value.cues[index + 1] : undefined;
 });
 
@@ -93,10 +93,10 @@ watch(
             return;
         }
 
-        const savedMeasure = getLastCueMeasure(newVideo.id);
+        const savedMark = getLastCueMark(newVideo.id);
         const initialCue =
-            (savedMeasure !== undefined
-                ? newVideo.cues.find((c) => c.measure == savedMeasure)
+            (savedMark !== undefined
+                ? newVideo.cues.find((c) => c.mark === savedMark)
                 : undefined) ?? newVideo.cues[0];
         currentCue.value = initialCue;
     },
@@ -164,7 +164,7 @@ function loadCue(cue: Cue) {
     }
 
     if (video.value) {
-        setLastCueMeasure(video.value.id, cue.measure);
+        setLastCueMark(video.value.id, cue.mark);
     }
 
     const newTics: Tic[] = [];
@@ -220,7 +220,7 @@ function stepCue(prev: boolean) {
     if (!video.value) return;
     currentCue.value =
         video.value.cues[
-            video.value.cues.findIndex((c) => c.measure == currentCue.value?.measure) +
+            video.value.cues.findIndex((c) => c.mark === currentCue.value?.mark) +
                 (prev ? -1 : 1)
         ];
 }
@@ -278,11 +278,11 @@ function stepCue(prev: boolean) {
         <template v-else-if="video && currentCue">
             <div class="bg-emerald-50 rounded-2xl p-4">
                 <div class="flex flex-wrap gap-4 gap-y-4 items-center justify-center">
-                    <!-- Measure selection -->
+                    <!-- Rehearsal mark selection -->
                     <div class="flex">
                         <button
                             class="rounded-s-lg bg-emerald-300 px-4 py-2 hover:bg-emerald-400 active:bg-emerald-400 disabled:bg-emerald-200 disabled:text-emerald-600 transition-all"
-                            :disabled="currentCue.measure == video.cues.at(0)!.measure"
+                            :disabled="currentCue.mark === video.cues.at(0)!.mark"
                             @click="stepCue(true)"
                         >
                             <div class="flex flex-col items-center">
@@ -295,22 +295,22 @@ function stepCue(prev: boolean) {
                             class="bg-emerald-300 px-4 py-2 hover:bg-emerald-400 active:bg-emerald-400 transition-all relative flex items-center"
                         >
                             <div class="border-2 px-3 py-1 text-lg font-semibold">
-                                {{ currentCue.measure }}
+                                {{ currentCue.mark }}
                             </div>
                             <ChevronDownIcon class="size-5 ms-1 -me-3" />
                             <select
                                 v-model="currentCue"
                                 class="absolute inset-0 h-full w-full opacity-0"
                             >
-                                <option v-for="cue in video.cues" :key="cue.measure" :value="cue">
-                                    {{ cue.measure }}
+                                <option v-for="cue in video.cues" :key="cue.mark" :value="cue">
+                                    {{ cue.mark }}
                                 </option>
                             </select>
                         </div>
 
                         <button
                             class="rounded-e-lg bg-emerald-300 px-4 py-2 hover:bg-emerald-400 active:bg-emerald-400 disabled:bg-emerald-200 disabled:text-emerald-600 transition-all"
-                            :disabled="currentCue.measure == video.cues.at(-1)!.measure"
+                            :disabled="currentCue.mark === video.cues.at(-1)!.mark"
                             @click="stepCue(false)"
                         >
                             <div class="flex flex-col items-center">
@@ -352,7 +352,7 @@ function stepCue(prev: boolean) {
                                 <div class="text-sm font-semibold">
                                     Loop{{
                                         isLoopOn
-                                            ? `ing ${currentCue.measure}-${nextCue?.measure ?? "end"}`
+                                            ? `ing ${currentCue.mark}-${nextCue?.mark ?? "end"}`
                                             : ""
                                     }}
                                 </div>

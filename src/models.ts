@@ -21,7 +21,7 @@ export interface Video {
 }
 
 export interface Cue {
-    measure: number;
+    mark: string;
     bpm: number;
     countoff: string;
     seek: number;
