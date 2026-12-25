@@ -223,7 +223,6 @@
         "id": "Arqrqe371lg",
         "length": 266,
         "cues": [
-            // 6 16 26 35 41 45 51
             {
                 "mark": "1",
                 "bpm": 60,
@@ -279,7 +278,6 @@
         "id": "XMjOah9Ifik",
         "length": 234,
         "cues": [
-            // 9 21 31 39 45
             {
                 "mark": "1",
                 "bpm": 60,
@@ -323,12 +321,71 @@
         "id": "3KE2IlKPkUM",
         "length": 358,
         "cues": [
-            // A B C D E F G H I J
             {
                 "mark": "1",
-                "bpm": 66,
-                "countoff": "Ttt_",
-                "seek": 2
+                "bpm": 42,
+                "countoff": "Tttt",
+                "seek": 1
+            },
+            {
+                "mark": "A",
+                "bpm": 42,
+                "countoff": "Ttt",
+                "seek": 48
+            },
+            {
+                "mark": "B",
+                "bpm": 42,
+                "countoff": "Tttt",
+                "seek": 77
+            },
+            {
+                "mark": "C",
+                "bpm": 42,
+                "countoff": "Tttt",
+                "seek": 116
+            },
+            {
+                "mark": "D",
+                "bpm": 42,
+                "countoff": "Tttt",
+                "seek": 136
+            },
+            {
+                "mark": "E",
+                "bpm": 42,
+                "countoff": "Tttt",
+                "seek": 169
+            },
+            {
+                "mark": "F",
+                "bpm": 42,
+                "countoff": "Tttt",
+                "seek": 206
+            },
+            {
+                "mark": "G",
+                "bpm": 42,
+                "countoff": "Tttt",
+                "seek": 237
+            },
+            {
+                "mark": "H",
+                "bpm": 42,
+                "countoff": "Tttt",
+                "seek": 256
+            },
+            {
+                "mark": "I",
+                "bpm": 42,
+                "countoff": "Ttt",
+                "seek": 279
+            },
+            {
+                "mark": "J",
+                "bpm": 42,
+                "countoff": "Ttt",
+                "seek": 303.6
             }
         ]
     },
@@ -339,9 +396,9 @@
         "cues": [
             {
                 "mark": "1",
-                "bpm": 66,
-                "countoff": "Ttt_",
-                "seek": 2.4
+                "bpm": 126,
+                "countoff": "Tttt",
+                "seek": 1.9
             }
         ]
     },
@@ -352,9 +409,9 @@
         "cues": [
             {
                 "mark": "1",
-                "bpm": 66,
-                "countoff": "Ttt_",
-                "seek": 2.4
+                "bpm": 168,
+                "countoff": "TtttTttt",
+                "seek": 2.9
             }
         ]
     }

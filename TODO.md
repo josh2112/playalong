@@ -1,0 +1,1 @@
+- Add 0.75x playback speed selection
