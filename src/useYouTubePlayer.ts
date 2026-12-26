@@ -7,6 +7,9 @@ declare global {
     }
 }
 
+export const PLAYBACK_RATES = [1, 0.75, 0.5] as const;
+export type PlaybackRate = (typeof PLAYBACK_RATES)[number];
+
 export function useYouTubePlayer(elId: string) {
     let player: any;
     let positionUpdateTimer: number | undefined;
@@ -15,7 +18,7 @@ export function useYouTubePlayer(elId: string) {
     const ready = ref(false);
     const isPlaying = ref(false);
     const position = ref(0);
-    const isHalfSpeed = ref(false);
+    const playbackRate = ref<PlaybackRate>(1);
 
     onMounted(() => {
         const init = () => {
@@ -52,8 +55,8 @@ export function useYouTubePlayer(elId: string) {
         }
     });
 
-    watch(isHalfSpeed, (halfSpeed) => {
-        player?.setPlaybackRate?.(halfSpeed ? 0.5 : 1);
+    watch(playbackRate, (rate) => {
+        player?.setPlaybackRate?.(rate);
     });
 
     const waitForVideoLoaded = async () =>
@@ -78,7 +81,7 @@ export function useYouTubePlayer(elId: string) {
         ready,
         isPlaying,
         position,
-        isHalfSpeed,
+        playbackRate,
         // cue paused at a position, so the countoff can run before playback
         loadVideo: async (videoId: string, seconds: number) => {
             if (!player) return;
@@ -86,7 +89,7 @@ export function useYouTubePlayer(elId: string) {
             player.loadVideoById({ videoId, startSeconds: seconds });
             await loaded;
             player.pauseVideo();
-            player.setPlaybackRate(isHalfSpeed.value ? 0.5 : 1);
+            player.setPlaybackRate(playbackRate.value);
         },
         seek: (seconds: number) => {
             player?.seekTo?.(seconds, true);

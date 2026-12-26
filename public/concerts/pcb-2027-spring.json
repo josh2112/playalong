@@ -8,91 +8,91 @@
                 "mark": "1",
                 "bpm": 88,
                 "countoff": "Tttt",
-                "seek": 4
+                "seek": 4.1
             },
             {
                 "mark": "9",
                 "bpm": 144,
                 "countoff": "Tttt",
-                "seek": 28.5
+                "seek": 28.62
             },
             {
                 "mark": "19",
                 "bpm": 144,
                 "countoff": "Tttt",
-                "seek": 45
+                "seek": 45.05
             },
             {
                 "mark": "30",
-                "bpm": 132,
+                "bpm": 130,
                 "countoff": "Tttt",
-                "seek": 64
+                "seek": 64.5
             },
             {
                 "mark": "38",
-                "bpm": 132,
+                "bpm": 128,
                 "countoff": "Tttt",
-                "seek": 81
+                "seek": 82.65
             },
             {
                 "mark": "48",
                 "bpm": 112,
                 "countoff": "Tttt",
-                "seek": 101
+                "seek": 101.2
             },
             {
                 "mark": "56",
                 "bpm": 76,
                 "countoff": "Tttt",
-                "seek": 125
+                "seek": 125.9
             },
             {
                 "mark": "64",
                 "bpm": 76,
                 "countoff": "Tttt",
-                "seek": 153
+                "seek": 153.4
             },
             {
                 "mark": "72",
                 "bpm": 76,
                 "countoff": "Tttt",
-                "seek": 181
+                "seek": 181.65
             },
             {
                 "mark": "83",
                 "bpm": 76,
                 "countoff": "Tttt",
-                "seek": 219
+                "seek": 219.3
             },
             {
                 "mark": "90",
                 "bpm": 144,
                 "countoff": "Tttt",
-                "seek": 239
+                "seek": 238.2
             },
             {
                 "mark": "98",
                 "bpm": 144,
                 "countoff": "Tttt",
-                "seek": 252
+                "seek": 251.6
             },
             {
                 "mark": "106",
                 "bpm": 144,
                 "countoff": "Tttt",
-                "seek": 265
+                "seek": 265.05
             },
             {
                 "mark": "114",
                 "bpm": 144,
                 "countoff": "Tttt",
-                "seek": 279
+                "seek": 278.90
             },
             {
                 "mark": "122",
                 "bpm": 132,
                 "countoff": "Tttt",
-                "seek": 293
+                "seek": 293.6
             }
         ]
     },
@@ -105,31 +105,31 @@
                 "mark": "1",
                 "bpm": 90,
                 "countoff": "Tttt",
-                "seek": 13
+                "seek": 14
             },
             {
                 "mark": "10",
                 "bpm": 90,
                 "countoff": "Tttt",
-                "seek": 35
+                "seek": 35.2
             },
             {
                 "mark": "18",
                 "bpm": 90,
                 "countoff": "Tttt",
-                "seek": 56
+                "seek": 56.1
             },
             {
                 "mark": "26",
                 "bpm": 110,
                 "countoff": "Tttt",
-                "seek": 76
+                "seek": 75.8
             },
             {
                 "mark": "34",
                 "bpm": 124,
                 "countoff": "Tttt",
-                "seek": 93
+                "seek": 93.18
             },
             {
                 "mark": "50",
@@ -141,7 +141,7 @@
                 "mark": "58",
                 "bpm": 149,
                 "countoff": "Tttt",
-                "seek": 123
+                "seek": 123.05
             },
             {
                 "mark": "66",
@@ -153,13 +153,13 @@
                 "mark": "74",
                 "bpm": 180,
                 "countoff": "Tttt",
-                "seek": 148
+                "seek": 148.20
             },
             {
                 "mark": "82",
                 "bpm": 192,
                 "countoff": "Tttt",
-                "seek": 158.5
+                "seek": 158.6
             }
         ]
     },
@@ -172,7 +172,7 @@
                 "mark": "1",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 32
+                "seek": 32.3
             },
             {
                 "mark": "A",
@@ -184,13 +184,13 @@
                 "mark": "B",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 131
+                "seek": 132.8
             },
             {
                 "mark": "C",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 159
+                "seek": 158.5
             },
             {
                 "mark": "D",
@@ -202,11 +202,11 @@
                 "mark": "E",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 215
+                "seek": 214.95
             },
             {
                 "mark": "F",
-                "bpm": 60,
+                "bpm": 55,
                 "countoff": "Tttt",
                 "seek": 266
             },
@@ -214,7 +214,7 @@
                 "mark": "G",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 295
+                "seek": 295.4
             }
         ]
     },
@@ -233,43 +233,43 @@
                 "mark": "6",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 27
+                "seek": 27.38
             },
             {
                 "mark": "16",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 67
+                "seek": 67.45
             },
             {
                 "mark": "26",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 107
+                "seek": 107.5
             },
             {
                 "mark": "35",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 143
+                "seek": 143.5
             },
             {
                 "mark": "41",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 168
+                "seek": 168.25
             },
             {
                 "mark": "45",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 184
+                "seek": 184.33
             },
             {
                 "mark": "51",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 208
+                "seek": 208.40
             }
         ]
     },
@@ -288,31 +288,31 @@
                 "mark": "9",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 34
+                "seek": 34.7
             },
             {
                 "mark": "21",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 87
+                "seek": 87.6
             },
             {
                 "mark": "31",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 130
+                "seek": 130.4
             },
             {
                 "mark": "39",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 169
+                "seek": 169.7
             },
             {
                 "mark": "45",
                 "bpm": 60,
                 "countoff": "Tttt",
-                "seek": 198
+                "seek": 199.3
             }
         ]
     },
@@ -331,53 +331,53 @@
                 "mark": "A",
                 "bpm": 42,
                 "countoff": "Ttt",
-                "seek": 48
+                "seek": 48.3
             },
             {
                 "mark": "B",
                 "bpm": 42,
                 "countoff": "Tttt",
-                "seek": 77
+                "seek": 77.4
             },
             {
                 "mark": "C",
                 "bpm": 42,
                 "countoff": "Tttt",
-                "seek": 116
+                "seek": 116.3
             },
             {
                 "mark": "D",
                 "bpm": 42,
-                "countoff": "Tttt",
-                "seek": 136
+                "countoff": "Ttt",
+                "seek": 136.5
             },
             {
                 "mark": "E",
                 "bpm": 42,
-                "countoff": "Tttt",
+                "countoff": "Ttt",
                 "seek": 169
             },
             {
                 "mark": "F",
                 "bpm": 42,
                 "countoff": "Tttt",
-                "seek": 206
+                "seek": 206.5
             },
             {
                 "mark": "G",
                 "bpm": 42,
                 "countoff": "Tttt",
-                "seek": 237
+                "seek": 237.7
             },
             {
                 "mark": "H",
                 "bpm": 42,
                 "countoff": "Tttt",
-                "seek": 256
+                "seek": 256.5
             },
             {
                 "mark": "I",
-                "bpm": 42,
+                "bpm": 37,
                 "countoff": "Ttt",
                 "seek": 279
             },

@@ -13,6 +13,7 @@ import { playerContextKey } from "./playerContext";
 import { useCatalog } from "./useCatalog";
 import { cancelCountoff, playCountoff } from "./useCountoff.ts";
 import { useSettings } from "./useSettings";
+import { PLAYBACK_RATES } from "./useYouTubePlayer";
 
 const props = defineProps<{
     band: string;
@@ -193,7 +194,7 @@ function playCue(cue: Cue) {
     if (canPlayAudio.value) {
         playCountoff(
             cue.countoff,
-            cue.bpm * (player.isHalfSpeed.value ? 0.5 : 1),
+            cue.bpm * player.playbackRate.value,
             () => (ticIndex.value += 1),
             () => {
                 player.play();
@@ -361,19 +362,17 @@ function stepCue(prev: boolean) {
                     </div>
 
                     <!-- Playback speed switches -->
-                    <div>
+                    <div class="flex">
                         <button
-                            class="rounded-s-lg bg-emerald-300 px-4 py-2 text-sm font-semibold hover:bg-emerald-400 active:bg-emerald-400 transition-all"
-                            :class="{ 'bg-emerald-800 text-white': !player.isHalfSpeed.value }"
-                            @click="player.isHalfSpeed.value = false"
+                            v-for="rate in PLAYBACK_RATES"
+                            :key="rate"
+                            class="first:rounded-s-lg last:rounded-e-lg bg-emerald-300 px-4 py-2 text-sm font-semibold hover:bg-emerald-400 active:bg-emerald-400 transition-all"
+                            :class="{
+                                'bg-emerald-800 text-white': player.playbackRate.value === rate,
+                            }"
+                            @click="player.playbackRate.value = rate"
                         >
-                            Normal</button
-                        ><button
-                            class="rounded-e-lg bg-emerald-300 px-4 py-2 text-sm font-semibold hover:bg-emerald-400 active:bg-emerald-400 transition-all"
-                            :class="{ 'bg-emerald-800 text-white': player.isHalfSpeed.value }"
-                            @click="player.isHalfSpeed.value = true"
-                        >
-                            Half speed
+                            {{ rate }}x
                         </button>
                     </div>
                 </div>
